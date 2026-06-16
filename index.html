@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>A2 - Flight Info</title>
+ <meta name="viewport"  content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="flight.css">
+ <script src="flight.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="headingText">
+        <h2>Hong Kong International Airport</h2>
+        <h2>Realtime Flight Information</h2>
+        </div>
+    </header>
+
+    <h3 id="currDate"></h3>
+  
+   <!-- Toggler Structure--> 
+    <div class="toggleBar">
+    <span id="departure">Departure</span>
+    <div class="toggleBar" id="Outer">
+     <div class="toggleBar" id="Mover"></div>
+    </div>
+    <span id="arrival">Arrival</span>
+    <button id="Reload">Reload</button>
+    </div>
+    <br>
+
+   <!-- Search Box-->
+    <input class="searchBox" id="searchBox" type="text" placeholder="Search Here"></input>
+    <button id="Reset">Reset</button>
+
+     <!--Departure/Arrival-->
+     <p class="Information" >
+        <strong><span id="depOrArr">Departure</span> Information  
+            <code id="insideBracket">(Next TWENTY Flights)</code>  
+        </strong>
+    </p>
+  
+    <!-- Flight Information Display Blocks-->  
+    <div class="Content" id="pcContent">
+    </div>
+</body>
+
+
+
+
+
+
+
+
+</html>
